@@ -9,7 +9,8 @@ SOURCES = [
     {"name": "بي بي سي عربي", "feeds": ["https://feeds.bbci.co.uk/arabic/rss.xml"], "homes": []},
 ]
 GUESS = ["/feed", "/feed/", "/rss", "/rss.xml", "/rss/", "/feeds/rss.xml", "/rss.php", "/?feed=rss2"]
-PER_SOURCE = 3
+PER_SOURCE = 6
+MAX_TOTAL = 25
 MAX_LEN = 100
 
 # ---------- فلترة العناوين: أخبار سياسية واقتصادية واجتماعية مهمة ومختصرة ----------
@@ -48,8 +49,17 @@ SPORT = ["الرياضة", "رياضي", "رياضية", "كرة", "الدوري
          "تعادل", "هزيمة", "يهزم", "بطولة", "كأس", "لاعب", "مدرب", "تدريب", "ملعب", "الأولمبي", "ميركاتو", "انتقال", "يضم", "يتعاقد",
          "برشلونة", "ليفربول", "مانشستر", "بايرن", "يوفنتوس", "ميلان", "إنتر", "الهلال", "النصر", "الأهلي", "الزمالك", "الوحدات", "الفيصلي",
          "ريال مدريد", "الريال", "ميسي", "رونالدو", "صلاح", "الفيفا", "الاتحاد الدولي", "تنس", "غولف", "فورمولا", "سباق"]
-SPORT_KEEP = ["ريال مدريد", "الريال", "نهائي", "النهائي", "النهائيات", "نصف النهائي", "ربع النهائي", "كأس العالم", "كأس أمم", "كأس آسيا",
+SPORT_KEEP = ["نهائي", "النهائي", "النهائيات", "نصف النهائي", "ربع النهائي", "كأس العالم", "كأس أمم", "كأس آسيا",
               "اليورو", "كوبا أمريكا", "الأولمبياد", "الألعاب الأولمبية", "التتويج", "يتوج", "يتوّج", "المتوج", "دوري أبطال", "تأهل", "يتأهل", "التصفيات"]
+
+# ريال مدريد: لا تظهر إلا نتائج مبارياته المفصلية (نهائيات ودوري الأبطال والكلاسيكو والسوبر والتتويج)
+RM = ["ريال مدريد", "الريال"]
+RM_DECISIVE = ["نهائي", "النهائي", "نصف النهائي", "ربع النهائي", "دوري أبطال", "الكلاسيكو", "السوبر", "كأس العالم للأندية", "التتويج", "يتوج", "يتوّج", "بطل"]
+
+def sport_ok(t):
+    if any(w in t for w in RM):
+        return any(w in t for w in RM_DECISIVE)
+    return any(w in t for w in SPORT_KEEP)
 
 def is_sport(t):
     return any(w in t for w in SPORT)
@@ -58,13 +68,33 @@ def important(t, local=False):
     if len(t) > MAX_LEN or any(w in t for w in EXCLUDE):
         return False
     if is_sport(t):
-        return any(w in t for w in SPORT_KEEP)
+        return sport_ok(t)
     if local:
         jo = any(w in t for w in ("الأردن", "الأردني", "الأردنية", "عمّان"))
         if any(w in t for w in WORLD) and not jo:
             return False
         return any(w in t for w in LOCAL)
     return any(w in t for w in INCLUDE)
+
+STOP = {"في", "من", "على", "الى", "إلى", "عن", "مع", "بعد", "قبل", "بين", "ان", "أن", "إن", "او", "أو", "ثم", "كما", "هذا", "هذه", "الذي", "التي", "حول", "خلال", "ضد", "عبر", "قال", "تقرير", "عاجل"}
+
+def tokens(t):
+    out = set()
+    for w in re.sub(r"[^\u0600-\u06FF0-9a-zA-Z ]", " ", t).split():
+        w = re.sub(r"[\u064B-\u065F]", "", w)
+        w = w.replace("أ", "ا").replace("إ", "ا").replace("آ", "ا").replace("ة", "ه").replace("ى", "ي")
+        if w.startswith("ال") and len(w) > 4:
+            w = w[2:]
+        if len(w) >= 3 and w not in STOP:
+            out.add(w)
+    return out
+
+def same_story(a, b):
+    ta, tb = tokens(a), tokens(b)
+    if not ta or not tb:
+        return False
+    common = len(ta & tb)
+    return common >= 3 and common / min(len(ta), len(tb)) >= 0.5
 
 def norm(t):
     return re.sub(r"[^\u0600-\u06FF0-9a-zA-Z]", "", t)[:35]
@@ -129,10 +159,13 @@ merged, seen_t = [], set()
 for i in range(PER_SOURCE):
     for lst in lists:
         if i < len(lst):
-            k = norm(lst[i]["title"])
-            if k not in seen_t:
-                seen_t.add(k)
-                merged.append(lst[i])
+            t = lst[i]["title"]
+            k = norm(t)
+            if k in seen_t or any(same_story(t, m["title"]) for m in merged):
+                continue
+            seen_t.add(k)
+            merged.append(lst[i])
+merged = merged[:MAX_TOTAL]
 
 now = datetime.datetime.utcnow().isoformat() + "Z"
 with open("status.json", "w", encoding="utf-8") as f:
