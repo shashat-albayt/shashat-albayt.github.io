@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:30:23.348002Z",
+ "updated": "2026-11-29T19:40:16.283588Z",
  "sources": [
   {
    "source": "المملكة",
@@ -12,13 +12,13 @@
    "source": "الغد",
    "feed": "https://alghad.com/rss",
    "raw": 15,
-   "kept": 6,
+   "kept": 5,
    "errors": []
   },
   {
    "source": "التلفزيون العربي",
    "feed": "https://www.alaraby.tv/feed",
-   "raw": 124,
+   "raw": 125,
    "kept": 9,
    "errors": []
   },
