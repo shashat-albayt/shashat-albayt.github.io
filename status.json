@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T08:20:18.208607Z",
+ "updated": "2026-11-29T08:30:21.110482Z",
  "sources": [
   {
    "source": "المملكة",
    "feed": "https://www.almamlakatv.com/rss.xml",
    "raw": 10,
-   "kept": 2,
+   "kept": 3,
    "errors": []
   },
   {
@@ -32,7 +32,7 @@
   {
    "source": "بي بي سي عربي",
    "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
-   "raw": 25,
+   "raw": 24,
    "kept": 2,
    "errors": []
   }
