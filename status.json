@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T02:00:25.015967Z",
+ "updated": "2026-11-29T02:10:16.417022Z",
  "sources": [
   {
    "source": "المملكة",
@@ -33,7 +33,7 @@
    "source": "بي بي سي عربي",
    "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
    "raw": 25,
-   "kept": 3,
+   "kept": 2,
    "errors": []
   }
  ]
