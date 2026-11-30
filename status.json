@@ -1,18 +1,18 @@
 {
- "updated": "2026-11-30T14:10:16.147640Z",
+ "updated": "2026-11-30T14:20:17.659116Z",
  "sources": [
   {
    "source": "المملكة",
    "feed": "https://www.almamlakatv.com/rss.xml",
    "raw": 10,
-   "kept": 4,
+   "kept": 5,
    "errors": []
   },
   {
    "source": "الغد",
    "feed": "https://alghad.com/rss",
    "raw": 15,
-   "kept": 7,
+   "kept": 8,
    "errors": []
   },
   {
