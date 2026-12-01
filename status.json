@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T03:20:21.869600Z",
+ "updated": "2026-12-01T03:30:19.642995Z",
  "sources": [
   {
    "source": "المملكة",
@@ -26,14 +26,14 @@
    "source": "الجزيرة نت",
    "feed": "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9",
    "raw": 25,
-   "kept": 8,
+   "kept": 7,
    "errors": []
   },
   {
    "source": "بي بي سي عربي",
    "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
    "raw": 24,
-   "kept": 5,
+   "kept": 4,
    "errors": []
   }
  ]
