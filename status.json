@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:00:27.187383Z",
+ "updated": "2026-12-01T23:10:16.052812Z",
  "sources": [
   {
    "source": "المملكة",
@@ -18,7 +18,7 @@
   {
    "source": "التلفزيون العربي",
    "feed": "https://www.alaraby.tv/feed",
-   "raw": 128,
+   "raw": 108,
    "kept": 9,
    "errors": []
   },
