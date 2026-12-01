@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T03:30:19.642995Z",
+ "updated": "2026-12-01T03:40:17.437017Z",
  "sources": [
   {
    "source": "المملكة",
    "feed": "https://www.almamlakatv.com/rss.xml",
    "raw": 10,
-   "kept": 0,
+   "kept": 1,
    "errors": []
   },
   {
