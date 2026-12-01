@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T15:10:21.297100Z",
+ "updated": "2026-12-01T15:20:18.620727Z",
  "sources": [
   {
    "source": "المملكة",
@@ -10,12 +10,10 @@
   },
   {
    "source": "الغد",
-   "feed": null,
-   "raw": 0,
-   "kept": 0,
-   "errors": [
-    "HTTPError:https://alghad.com/rss"
-   ]
+   "feed": "https://alghad.com/rss",
+   "raw": 15,
+   "kept": 6,
+   "errors": []
   },
   {
    "source": "التلفزيون العربي",
@@ -34,7 +32,7 @@
   {
    "source": "بي بي سي عربي",
    "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
-   "raw": 24,
+   "raw": 25,
    "kept": 2,
    "errors": []
   }
