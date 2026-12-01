@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T12:50:19.494700Z",
+ "updated": "2026-12-01T13:00:30.175634Z",
  "sources": [
   {
    "source": "المملكة",
    "feed": "https://www.almamlakatv.com/rss.xml",
    "raw": 10,
-   "kept": 0,
+   "kept": 1,
    "errors": []
   },
   {
@@ -18,7 +18,7 @@
   {
    "source": "التلفزيون العربي",
    "feed": "https://www.alaraby.tv/feed",
-   "raw": 127,
+   "raw": 128,
    "kept": 9,
    "errors": []
   },
