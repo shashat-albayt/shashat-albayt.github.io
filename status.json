@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:40:19.544450Z",
+ "updated": "2026-12-01T11:50:16.294771Z",
  "sources": [
   {
    "source": "المملكة",
@@ -12,7 +12,7 @@
    "source": "الغد",
    "feed": "https://alghad.com/rss",
    "raw": 15,
-   "kept": 3,
+   "kept": 6,
    "errors": []
   },
   {
@@ -33,7 +33,7 @@
    "source": "بي بي سي عربي",
    "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
    "raw": 24,
-   "kept": 1,
+   "kept": 2,
    "errors": []
   }
  ]
