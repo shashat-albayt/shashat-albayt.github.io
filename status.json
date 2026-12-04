@@ -1,24 +1,26 @@
 {
- "updated": "2026-12-03T12:54:41.921729Z",
+ "updated": "2026-12-04T08:14:39.328638Z",
  "sources": [
   {
    "source": "المملكة",
    "feed": "https://www.almamlakatv.com/rss.xml",
    "raw": 10,
-   "kept": 1,
-   "errors": []
-  },
-  {
-   "source": "الغد",
-   "feed": "https://alghad.com/rss",
-   "raw": 15,
    "kept": 2,
    "errors": []
   },
   {
+   "source": "الغد",
+   "feed": null,
+   "raw": 0,
+   "kept": 0,
+   "errors": [
+    "HTTPError:https://alghad.com/rss"
+   ]
+  },
+  {
    "source": "التلفزيون العربي",
    "feed": "https://www.alaraby.tv/feed",
-   "raw": 133,
+   "raw": 127,
    "kept": 9,
    "errors": []
   },
@@ -26,14 +28,14 @@
    "source": "الجزيرة نت",
    "feed": "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9",
    "raw": 25,
-   "kept": 8,
+   "kept": 7,
    "errors": []
   },
   {
    "source": "بي بي سي عربي",
    "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
-   "raw": 25,
-   "kept": 5,
+   "raw": 23,
+   "kept": 2,
    "errors": []
   }
  ]
