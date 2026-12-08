@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:46:11.329828Z",
+ "updated": "2026-12-08T11:21:53.141409Z",
  "sources": [
   {
    "source": "المملكة",
@@ -20,7 +20,7 @@
   {
    "source": "التلفزيون العربي",
    "feed": "https://www.alaraby.tv/feed",
-   "raw": 82,
+   "raw": 127,
    "kept": 9,
    "errors": []
   },
@@ -28,7 +28,7 @@
    "source": "الجزيرة نت",
    "feed": "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9",
    "raw": 25,
-   "kept": 8,
+   "kept": 5,
    "errors": []
   },
   {
