@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-20T02:16:15.501043Z",
+ "updated": "2026-12-20T08:25:37.129805Z",
  "sources": [
   {
    "source": "المملكة",
    "feed": "https://www.almamlakatv.com/rss.xml",
    "raw": 10,
-   "kept": 3,
+   "kept": 1,
    "errors": []
   },
   {
    "source": "الغد",
    "feed": "https://alghad.com/rss",
    "raw": 15,
-   "kept": 1,
+   "kept": 3,
    "errors": []
   },
   {
    "source": "التلفزيون العربي",
    "feed": "https://www.alaraby.tv/feed",
-   "raw": 59,
-   "kept": 8,
+   "raw": 105,
+   "kept": 9,
    "errors": []
   },
   {
