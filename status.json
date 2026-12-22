@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-22T18:13:50.254609Z",
+ "updated": "2026-12-22T23:15:56.571220Z",
  "sources": [
   {
    "source": "المملكة",
    "feed": "https://www.almamlakatv.com/rss.xml",
    "raw": 10,
-   "kept": 3,
+   "kept": 1,
    "errors": []
   },
   {
    "source": "الغد",
    "feed": "https://alghad.com/rss",
    "raw": 15,
-   "kept": 5,
+   "kept": 2,
    "errors": []
   },
   {
@@ -28,7 +28,7 @@
    "source": "الجزيرة نت",
    "feed": "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9",
    "raw": 25,
-   "kept": 9,
+   "kept": 8,
    "errors": []
   },
   {
