@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-23T10:40:12.507475Z",
+ "updated": "2026-12-23T17:36:03.569435Z",
  "sources": [
   {
    "source": "المملكة",
    "feed": "https://www.almamlakatv.com/rss.xml",
    "raw": 10,
-   "kept": 6,
+   "kept": 5,
    "errors": []
   },
   {
    "source": "الغد",
    "feed": "https://alghad.com/rss",
    "raw": 15,
-   "kept": 5,
+   "kept": 8,
    "errors": []
   },
   {
@@ -35,7 +35,7 @@
    "source": "بي بي سي عربي",
    "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
    "raw": 25,
-   "kept": 1,
+   "kept": 2,
    "errors": []
   }
  ]
